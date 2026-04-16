@@ -1,0 +1,42 @@
+body {
+  font-family: sans-serif;
+  background: linear-gradient(135deg, #fff9e6, #fff2cc);
+}
+
+.auth-container {
+  max-width: 400px;
+  margin: auto;
+  margin-top: 50px;
+  padding: 30px;
+  background: white;
+  border-radius: 15px;
+}
+
+.auth-form input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.auth-btn {
+  width: 100%;
+  padding: 10px;
+  background: orange;
+  border: none;
+  cursor: pointer;
+}
+
+.toggle-tabs {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+.tab-btn {
+  flex: 1;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.active {
+  background: gold;
+}
